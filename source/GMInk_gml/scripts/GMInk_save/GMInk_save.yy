@@ -1,0 +1,10 @@
+{
+  "$GMScript":"v1",
+  "%Name":"GMInk_save",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"GMInk_save",
+  "parent":{"name":"GMInk","path":"folders/GMInk.yy",},
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
