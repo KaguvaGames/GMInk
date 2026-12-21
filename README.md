@@ -91,6 +91,11 @@ Checked in December 2026.
 - [gmink-redux](https://github.com/stalkerhumanoid/gmink-redux) (MIT) carries that one on. It puts inkle's .NET runtime into a native library: Windows and Linux only, one story at a time, and its author is looking for someone to take it over.
 - We found no other ink runtime written in GML.
 
+## Support
+
+GMInk is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
+
 ## Licence
 
 Free for any purpose, also in games you sell, with one line in the credits:
