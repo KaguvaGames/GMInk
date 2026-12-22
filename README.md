@@ -54,6 +54,9 @@ A small program ([tools/reference](tools/reference/README.md)) runs stories with
 | Android (emulator) | 25,978 | 0 | |
 | iOS (simulator) | 25,978 | 0 | |
 | iOS (simulator), native code (YYC) | 25,978 | 0 | |
+| iPhone 13 (real phone) | 25,978 | 0 | |
+| iPhone 13 (real phone), native code (YYC) | 25,978 | 0 | |
+| Pixel 9 (real phone, Android 17) | 25,978 | 0 | |
 
 GameMaker 2024.14.4. The demo's screens were looked at on Windows, wide and upright; and in Edge, where a script clicked the choices, Save, Load and Radio, used the keys and changed the window's shape.
 
@@ -61,12 +64,12 @@ Where GMInk differs from inkle's runtime, on purpose, is at the end of [the guid
 
 ## Never tried
 
-- Real phones and tablets.
+- Tablets, and phones other than an iPhone 13 and a Pixel 9.
 - Native code (YYC) on Windows, macOS, Linux and Android.
 - Firefox, Safari, Opera GX, consoles.
 - A big finished game's story. The largest one tested has 75 KB of JSON.
 - The demo with a real finger: touching and dragging.
-- The demo's screen on Android and iOS (only the self-test ran there).
+- The demo's screen on Android and iOS (only the self-test ran there, inside the demo).
 
 ## Speed
 
@@ -79,6 +82,9 @@ Measured once, with other work going on, so only a rough idea. "Loading" is 264 
 | Android emulator | 1.5 s | 0.7 ms |
 | HTML5 (Edge) | 0.6 s | 0.2 ms |
 | iOS simulator, YYC | 0.8 s | 0.3 ms |
+| iPhone 13 | 1.1 s | 0.5 ms |
+| iPhone 13, YYC | 0.3 s | 0.13 ms |
+| Pixel 9 | 1.6 s | 0.7 ms |
 
 Reading is a matter of milliseconds. Loading a very long story can take a second or more: do it on a loading screen, once, and use `ink_reset` to begin again.
 
