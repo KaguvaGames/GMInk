@@ -32,6 +32,19 @@ ink_restore(story, save_text);
 
 **Start here:** [the guide](docs/GUIDE.md). All functions: [docs/API.md](docs/API.md).
 
+## When to use it
+
+**A good choice for:**
+
+- Stories with many choices and paths, written in ink with inkle's free editor Inky.
+- Teams where a writer works on the story alone and tests it without opening GameMaker.
+- Stories that remember what the player did, with saving and several conversations at the same time.
+
+**Better with something else:**
+
+- A few lines of talk without choices: an array of texts or a small JSON file is enough.
+- Very long stories on slow phones: loading took 1.6 s for each MB on a Pixel 9, so load once, behind a loading screen.
+
 ## The demo
 
 Open `source/GMInk_gml/GMInk.yyp` and run it. A short story about a lighthouse in a storm ([its ink](story/keeper.ink)), with pictures and speakers from tags, oil and bag from variables, a lamp that the story switches on, a radio that is a second flow, and saving. Pick with the mouse, a finger, the number keys, or arrows and Space. Scroll with the wheel or a finger. It fits a phone held upright too.
