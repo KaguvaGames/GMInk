@@ -252,7 +252,7 @@ function t_values() {
 
 function t_game() {
 	var _s = t_story("tour"), _seen = [], _all;
-	t_is(ink_global_tags(_s), ["title: Tour", "author: Kaguva Games"], "tags of the story");
+	t_is(ink_global_tags(_s), ["title: Tour", "author: Kaguva"], "tags of the story");
 	t_is(ink_tags_at(_s, "garden"), ["place: garden"], "tags of a knot");
 	t_is(ink_tags_at(_s, "garden.pond"), ["wet"], "tags of a stitch");
 	t_is(ink_knots(_s), ["garden", "cellar", "add", "shout"], "knots");
@@ -262,7 +262,7 @@ function t_game() {
 	t_ok(ink_can_continue(_s), "can continue");
 	t_ok(!ink_is_over(_s), "not over");
 	t_is(ink_continue(_s), "Welcome, Ada.\n", "the first line");
-	t_is(ink_tags(_s), ["title: Tour", "author: Kaguva Games", "voice: guide"], "tags of the line");
+	t_is(ink_tags(_s), ["title: Tour", "author: Kaguva", "voice: guide"], "tags of the line");
 	t_is(ink_text(_s), "Welcome, Ada.\n", "the line again");
 	t_is(ink_choice_count(_s), 0, "no choices in the middle");
 	t_is(ink_continue(_s), "You have 3 gold.\n", "the second line");

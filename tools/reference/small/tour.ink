@@ -1,5 +1,5 @@
 # title: Tour
-# author: Kaguva Games
+# author: Kaguva
 VAR gold = 3
 VAR name = "Ada"
 Welcome, {name}. # voice: guide

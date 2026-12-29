@@ -112,14 +112,14 @@ Checked in December 2026.
 
 ## Support
 
-GMInk is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva Games
+GMInk is free, also in games that you sell (see the licence). If it helps your game, you can support Kaguva
 on Ko-fi: https://ko-fi.com/kaguva. Tips pay for new extensions and test devices. They are never required.
 
 ## Licence
 
 Free for any purpose, also in games you sell, with one line in the credits:
 
-> Uses GMInk by Kaguva Games
+> Uses GMInk by Kaguva
 
 See [LICENSE](LICENSE). The scripts follow inkle's runtime, which has the MIT licence: give its text with your game as well. It is in [LICENSE-THIRD-PARTY.txt](LICENSE-THIRD-PARTY.txt), with the licences of the test stories and the demo's font.
 

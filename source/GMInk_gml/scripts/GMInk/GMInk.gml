@@ -1,4 +1,4 @@
-// GMInk 1.0.0: stories written in ink, inkle's scripting language, in GameMaker. By Kaguva Games. Not made or endorsed by inkle.
+// GMInk 1.0.0: stories written in ink, inkle's scripting language, in GameMaker. By Kaguva. Not made or endorsed by inkle.
 // Everything a game calls is in this script. The guide is docs/GUIDE.md, the list of functions docs/API.md.
 //
 //     story = ink_load("story.ink.json");

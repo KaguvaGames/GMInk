@@ -1,5 +1,5 @@
 # title: The Last Keeper
-# author: Kaguva Games
+# author: Kaguva
 // The demo's story. Compile it with inklecate or Inky's "Export to JSON" into source/GMInk_gml/datafiles/story/keeper.ink.json
 // Tags the demo understands: "who: name" gives a line a speaker, "scene: name" changes the picture
 VAR oil = 2
